@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ACADEMY | Courses</title>
+
+    <link href="assest/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="./assest/css/reset.css">
+    <link rel="stylesheet" href="./assest/css/style.css">
+
+</head>
+
+<body>
+
+    <!-- ==================== NAVBAR ==================== -->
+
+    <nav class="navbar navbar-expand-lg fixed-top">
+
+        <div class="container">
+
+            <a class="navbar-brand site-logo" href="index.html">
+                ACADEMY
+            </a>
+
+            <form class="search-area d-none d-lg-block">
+
+                <input type="search" placeholder="Type Something">
+
+                <button>
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                </button>
+
+            </form>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+
+                <ul class="navbar-nav">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#service">
+                            Services
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#team">
+                            Team
+                        </a>
+                    </li>
+                     <li class="nav-item">
+                        <a class="nav-link active" href="courses.html">
+                            Courses
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="events.html">
+                            Events
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link nav-icon" href="login.html">
+
+                            <i class="fa-solid fa-right-to-bracket"></i>
+
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link nav-icon" href="Register.html">
+
+                            <i class="fa-solid fa-user-plus"></i>
+
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- ==================== PAGE HEADER ==================== -->
+
+    <section class="hero-section mt-5 py-5">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <!-- Left -->
+                <div class="col-lg-6">
+
+                    <span class="hero-tag">
+                        Online Learning Platform
+                    </span>
+
+                    <h1 class="hero-title mt-3">
+                        Develop your skills in a new and unique way
+                    </h1>
+
+                    <p class="hero-text mt-4">
+                        Discover professional courses designed by experts.
+                        Learn anytime, anywhere and improve your future with
+                        interactive lessons and practical projects.
+                    </p>
+
+                    <div class="hero-buttons mt-4">
+
+                        <a href="Register.html" class="btn btn-main">
+                            Enroll Now
+                        </a>
+
+                        <a href="#" class="video-btn">
+
+                            <span class="play-btn">
+                                <i class="fa-solid fa-play"></i>
+                            </span>
+
+                            Watch Videos
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- Right -->
+                <div class="col-lg-6">
+
+                    <div class="hero-image">
+
+                        <div class="circle-border">
+                            <div class="circle"><img src="./assest/image/ChatGPT Image 25  202607_31_32.png"
+                                    class="student" alt="student"></div>
+                        </div>
+
+
+                        <!-- Card 1 -->
+                        <div class="floating-card card-one">
+
+                            <div class="icon">
+                                <i class="fa-solid fa-circle-play"></i>
+                            </div>
+
+                            <div>
+
+                                <h6>100+</h6>
+
+                                <small>Video Tutorials</small>
+
+                            </div>
+
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="floating-card card-two">
+
+                            <div class="icon">
+                                <i class="fa-solid fa-user-graduate"></i>
+                            </div>
+
+                            <div>
+
+                                <h6>50K+</h6>
+
+                                <small>Happy Students</small>
+
+                            </div>
+
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div class="floating-card card-three">
+
+                            <div class="icon">
+                                <i class="fa-solid fa-book-open"></i>
+                            </div>
+
+                            <div>
+
+                                <h6>200+</h6>
+
+                                <small>Expert Courses</small>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CATEGORY ==================== -->
+
+    <section class="py-5">
+
+        <div class="container">
+
+            <div class="text-center mb-5">
+
+                <h6 class=" courses text-uppercase fw-bold">
+
+                    Latest Courses
+
+                </h6>
+
+                <h2 class=" courses fw-bold">
+
+                    Courses Categories
+
+                </h2>
+
+            </div>
+
+            <div class="d-flex justify-content-center flex-wrap gap-3 mb-5">
+
+                <button class="btn btn-category active" data-filter="all">Show All</button>
+
+                <button class="btn btn-category" data-filter="web">Web Design</button>
+
+                <button class="btn btn-category" data-filter="development">Development</button>
+
+                <button class="btn btn-category" data-filter="wordpress">WordPress</button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==================== COURSES ==================== -->
+
+    <section class="pb-5">
+
+        <div class="container">
+
+            <div class="row g-4">
+
+                <!-- Course 1 -->
+                <div class="col-lg-4 col-md-6 course-item" data-category="web">
+                    <div class="card course-card border-0 shadow-sm h-100">
+
+                        <div class="position-relative">
+                            <img src="./assest/image/course-01 .jpg" class="card-img-top" alt="Course">
+
+                            <span
+                                class="badge bg-light text-primary position-absolute top-0 start-0 m-3 px-3 py-2 rounded-pill">
+                                Web Design
+                            </span>
+
+                            <div class="price-circle">
+                                <span>$160</span>
+                            </div>
+                        </div>
+
+                        <div class="card-body">
+
+                            <small class="small">
+                                Stella Blair
+                            </small>
+
+                            <h5 class="fw-bold mt-2">
+                                Learn Web Design
+                            </h5>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Course 2 -->
+                <div class="col-lg-4 col-md-6 course-item" data-category="development">
+                    <div class="card course-card border-0 shadow-sm h-100">
+
+                        <div class="position-relative">
+                            <img src="./assest/image/course-02 .jpg" class="card-img-top" alt="Course">
+
+                            <span
+                                class="badge bg-light text-primary position-absolute top-0 start-0 m-3 px-3 py-2 rounded-pill">
+                                Development
+                            </span>
+
+                            <div class="price-circle">
+                                <span>$340</span>
+                            </div>
+                        </div>
+
+                        <div class="card-body">
+
+                            <small class="small">
+                                David Hutson
+                            </small>
+
+                            <h5 class="fw-bold mt-2">
+                                Web Development Tips
+                            </h5>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Course 3 -->
+                <div class="col-lg-4 col-md-6 course-item" data-category="wordpress">
+                    <div class="card course-card border-0 shadow-sm h-100">
+
+                        <div class="position-relative">
+                            <img src="./assest/image/course-03 .jpg" class="card-img-top" alt="Course">
+
+                            <span
+                                class="badge bg-light text-primary position-absolute top-0 start-0 m-3 px-3 py-2 rounded-pill">
+                                WordPress
+                            </span>
+
+                            <div class="price-circle">
+                                <span>$640</span>
+                            </div>
+                        </div>
+
+                        <div class="card-body">
+
+                            <small class="small">
+                                Cindy Walker
+                            </small>
+
+                            <h5 class="fw-bold mt-2">
+                                Become a WordPress Expert
+                            </h5>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Course 4 -->
+                <div class="col-lg-4 col-md-6 course-item" data-category="web">
+                    <div class="card course-card border-0 shadow-sm h-100">
+
+                        <div class="position-relative">
+                            <img src="./assest/image/course-04.jpg" class="card-img-top" alt="Course">
+
+                            <span
+                                class="badge bg-light text-primary position-absolute top-0 start-0 m-3 px-3 py-2 rounded-pill">
+                                Web Design
+                            </span>
+
+                            <div class="price-circle">
+                                <span>$450</span>
+                            </div>
+                        </div>
+
+                        <div class="card-body">
+
+                            <small class="small">
+                                Stella Blair
+                            </small>
+
+                            <h5 class="fw-bold mt-2">
+                                Advanced UI Design
+                            </h5>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Course 5 -->
+                <div class="col-lg-4 col-md-6 course-item" data-category="development">
+                    <div class="card course-card border-0 shadow-sm h-100">
+
+                        <div class="position-relative">
+                            <img src="./assest/image/course-05.jpg" class="card-img-top" alt="Course">
+
+                            <span
+                                class="badge bg-light text-primary position-absolute top-0 start-0 m-3 px-3 py-2 rounded-pill">
+                                Development
+                            </span>
+
+                            <div class="price-circle">
+                                <span>$320</span>
+                            </div>
+                        </div>
+
+                        <div class="card-body">
+
+                            <small class="small">
+                                Sophia Rose
+                            </small>
+
+                            <h5 class="fw-bold mt-2">
+                                JavaScript Essentials
+                            </h5>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Course 6 -->
+                <div class="col-lg-4 col-md-6 course-item" data-category="wordpress">
+                    <div class="card course-card border-0 shadow-sm h-100">
+
+                        <div class="position-relative">
+                            <img src="./assest/image/course-06.jpg" class="card-img-top" alt="Course">
+
+                            <span
+                                class="badge bg-light text-primary position-absolute top-0 start-0 m-3 px-3 py-2 rounded-pill">
+                                WordPress
+                            </span>
+
+                            <div class="price-circle">
+                                <span>$280</span>
+                            </div>
+                        </div>
+
+                        <div class="card-body">
+
+                            <small class="small">
+                                David Hutson
+                            </small>
+
+                            <h5 class="fw-bold mt-2">
+                                Master WordPress Today
+                            </h5>
+
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- ================= POPULAR COURSES ================= -->
+
+    <section class="popular-courses py-5">
+
+        <div class="container">
+
+            <div class="text-center mb-5">
+
+                <h6>POPULAR COURSES</h6>
+
+                <h2>
+                    Most Popular Courses
+                </h2>
+
+            </div>
+
+
+            <div class="row g-4">
+
+
+                <!-- Course 1 -->
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="popular-card">
+
+                        <div class="image-box">
+
+                            <img src="assest/image/course-04.jpg">
+
+                            <span class="discount">
+                                30% OFF
+                            </span>
+
+                        </div>
+
+
+                        <div class="popular-body">
+
+                            <small>
+                                Web Design
+                            </small>
+
+                            <h4>
+                                Advanced UI Design
+                            </h4>
+
+
+                            <div class="course-info">
+
+                                <span>
+                                    <i class="fa-solid fa-user"></i>
+                                    5K Students
+                                </span>
+
+                                <span>
+                                    <i class="fa-solid fa-star"></i>
+                                    4.9
+                                </span>
+
+                            </div>
+
+
+                            <p class="instructor">
+                                <i class="fa-solid fa-chalkboard-user"></i>
+                                Instructor: Stella Blair
+                            </p>
+
+
+                            <div class="price">
+
+                                <span class="old-price">
+                                    $450
+                                </span>
+
+                                <span class="new-price">
+                                    $315
+                                </span>
+
+                            </div>
+
+
+                            <a href="Register.html" class="btn enroll-btn">
+                                Enroll Now
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+
+                <!-- Course 2 -->
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="popular-card">
+
+                        <div class="image-box">
+
+                            <img src="assest/image/course-05.jpg">
+
+                            <span class="discount">
+                                25% OFF
+                            </span>
+
+                        </div>
+
+
+                        <div class="popular-body">
+
+                            <small>
+                                Development
+                            </small>
+
+                            <h4>
+                                JavaScript Essentials
+                            </h4>
+
+
+                            <div class="course-info">
+
+                                <span>
+                                    <i class="fa-solid fa-user"></i>
+                                    8K Students
+                                </span>
+
+                                <span>
+                                    <i class="fa-solid fa-star"></i>
+                                    4.8
+                                </span>
+
+                            </div>
+
+
+                            <p class="instructor">
+                                <i class="fa-solid fa-chalkboard-user"></i>
+                                Instructor: Sophia Rose
+                            </p>
+
+
+                            <div class="price">
+
+                                <span class="old-price">
+                                    $320
+                                </span>
+
+                                <span class="new-price">
+                                    $240
+                                </span>
+
+                            </div>
+
+
+                            <a href="Register.html" class="btn enroll-btn">
+                                Enroll Now
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+
+                <!-- Course 3 -->
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="popular-card">
+
+                        <div class="image-box">
+
+                            <img src="assest/image/course-03 .jpg">
+
+                            <span class="discount">
+                                40% OFF
+                            </span>
+
+                        </div>
+
+
+                        <div class="popular-body">
+
+                            <small>
+                                WordPress
+                            </small>
+
+                            <h4>
+                                WordPress Expert
+                            </h4>
+
+
+                            <div class="course-info">
+
+                                <span>
+                                    <i class="fa-solid fa-user"></i>
+                                    6K Students
+                                </span>
+
+                                <span>
+                                    <i class="fa-solid fa-star"></i>
+                                    4.7
+                                </span>
+
+                            </div>
+
+
+                            <p class="instructor">
+                                <i class="fa-solid fa-chalkboard-user"></i>
+                                Instructor: Cindy Walker
+                            </p>
+
+
+                            <div class="price">
+
+                                <span class="old-price">
+                                    $640
+                                </span>
+
+                                <span class="new-price">
+                                    $384
+                                </span>
+
+                            </div>
+
+
+                            <a href="Register.html" class="btn enroll-btn">
+                                Enroll Now
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= STUDENTS REVIEWS ================= -->
+
+    <section class="reviews-section py-5">
+
+        <div class="container">
+
+            <div class="text-center mb-5">
+
+                <h6>TESTIMONIALS</h6>
+
+                <h2 class="fw-bold">
+                    What Our Students Say
+                </h2>
+
+            </div>
+
+
+            <div class="row g-4">
+
+
+                <!-- Review 1 -->
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="review-card">
+
+                        <div class="student-info">
+
+                            <img src="assest/image/student1.jpeg">
+
+                            <div>
+
+                                <h5>
+                                    Sarah Ahmed
+                                </h5>
+
+                                <span>
+                                    Web Developer
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="stars">
+                            ★★★★★
+                        </div>
+
+
+                        <p>
+                            The courses are very helpful and easy
+                            to understand. I improved my skills a lot.
+                        </p>
+
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Review 2 -->
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="review-card">
+
+                        <div class="student-info">
+
+                            <img src="assest/image/student2.jpeg">
+
+                            <div>
+
+                                <h5>
+                                    Mohamed Ali
+                                </h5>
+
+                                <span>
+                                    Frontend Developer
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="stars">
+                            ★★★★★
+                        </div>
+
+
+                        <p>
+                            Amazing instructors and practical projects.
+                            I learned a lot from these courses.
+                        </p>
+
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Review 3 -->
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="review-card">
+
+                        <div class="student-info">
+
+                            <img src="assest/image/student3.jpeg">
+
+                            <div>
+
+                                <h5>
+                                    Lina Hassan
+                                </h5>
+
+                                <span>
+                                    UI Designer
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="stars">
+                            ★★★★★
+                        </div>
+
+
+                        <p>
+                            Great platform with high quality lessons
+                            and useful content.
+                        </p>
+
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!---------------------------------FOOTER---------------------------------------->
+    <footer class="footer-section">
+        <div class="footer-shape shape-one"></div>
+        <div class="footer-shape shape-two"></div>
+
+        <div class="container">
+            <div class="row g-5 footer-top">
+                <div class="col-lg-3 col-md-6">
+                    <a class="site-logo footer-logo" href="#">SCHOLAR</a>
+                    <p class="footer-about">
+                        Scholar helps students and teachers connect through simple,
+                        modern online courses. Our mission is to make quality
+                        education accessible to everyone, everywhere.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html#home">Home</a></li>
+                        <li><a href="index.html#service">Services</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="index.html#team">Team</a></li>
+                        <li><a href="events.html">Events</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h4>Courses</h4>
+                    <ul class="footer-links">
+                        <li><a href="courses.html">Web Design</a></li>
+                        <li><a href="courses.html">Development</a></li>
+                        <li><a href="courses.html">WordPress</a></li>
+                        <li><a href="courses.html">Full Stack</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h4>Explore More</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html#service">Services</a></li>
+                        <li><a href="index.html#team">Team</a></li>
+                        <li><a href="events.html">Events</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4>Contact Us</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            123 Main Street, New York, USA
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope"></i>
+                            info@scholar.com
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-phone"></i>
+                            +1 234 567 890
+                        </li>
+                    </ul>
+
+                    <div class="footer-map">
+                        <iframe src="https://www.google.com/maps?q=New%20York&output=embed" allowfullscreen=""
+                            loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+            <hr class="footer-divider">
+            <div class="footer-bottom">
+                <p>Copyright © 2026 Scholar Organization. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+<button id="backToTop" class="btn  rounded-circle position-fixed bottom-0 end-0 m-4">
+    <i class="bi bi-chevron-double-up"></i>
+  </button>
+
+    <script src="assest/js/bootstrap.min.js"></script>
+    <script src="assest/js/plugin.js"></script>
+</body>
+
+</html>

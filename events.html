@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Upcoming Events | ACADEMY</title>
+    <link href="assest/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="assest/css/reset.css">
+    <link rel="stylesheet" href="assest/css/style.css">
+</head>
+
+<body>
+
+    <!---------------------------------Navbar---------------------------------------->
+
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand site-logo" href="#">
+                ACADEMY
+            </a>
+            <form class="search-area d-none d-lg-block">
+                <input type="search" placeholder="Type Something">
+                <button>
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+            </form>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link " href="index.html#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#service">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#team">Team</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="courses.html">Courses</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="events.html">Events</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-icon" href="login.html">
+                            <i class="fa-solid fa-right-to-bracket"></i>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-icon" href="Register.html">
+                            <i class="fa-solid fa-user-plus"></i>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!---------------------------------Events Hero---------------------------------------->
+
+<section class="hero-section mt-5 py-5">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <!-- Left -->
+            <div class="col-lg-6">
+
+                <span class="hero-tag">
+                    Live &amp; In-Person Learning
+                </span>
+
+                <h1 class="hero-title mt-3">
+                    Never miss a learning moment
+                </h1>
+
+                <p class="hero-text mt-4">
+                    Join hands-on workshops and bootcamps led by industry experts.
+                    Book your seat, sharpen your skills, and connect with the Scholar community.
+                </p>
+
+                <div class="hero-buttons mt-4">
+
+                    <a href="#events" class="btn btn-main">
+                        Browse Events
+                    </a>
+
+                    <a href="#eventsCarousel" class="video-btn">
+                        <span class= "play-btn" >
+                            <i class="fa-solid fa-play"></i>
+                        </span>
+                        Watch Highlights
+                    </a>
+
+                </div>
+            </div>
+
+            <!-- Right -->
+            <div class="col-lg-6">
+
+                <div class="hero-image d-flex align-items-center justify-content-center ">
+
+                    <div class="bg-purple text-white rounded-4 p-4 shadow-lg" style="max-width:380px; width:100%;">
+
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="fw-bold fs-5">February 2036</span>
+                            <i class="bi bi-calendar3 fs-5 opacity-75"></i>
+                        </div>
+
+                        <div class="cal-grid gap-1 text-center small">
+                            <div class="opacity-50 fw-semibold pb-1">S</div>
+                            <div class="opacity-50 fw-semibold pb-1">M</div>
+                            <div class="opacity-50 fw-semibold pb-1">T</div>
+                            <div class="opacity-50 fw-semibold pb-1">W</div>
+                            <div class="opacity-50 fw-semibold pb-1">T</div>
+                            <div class="opacity-50 fw-semibold pb-1">F</div>
+                            <div class="opacity-50 fw-semibold pb-1">S</div>
+
+                            <div></div><div></div><div></div><div></div>
+                            <div class="rounded-2 py-1">1</div><div class="rounded-2 py-1">2</div><div class="rounded-2 py-1">3</div>
+                            <div class="rounded-2 py-1">4</div><div class="rounded-2 py-1">5</div><div class="rounded-2 py-1">6</div><div class="rounded-2 py-1">7</div><div class="rounded-2 py-1">8</div><div class="rounded-2 py-1">9</div><div class="rounded-2 py-1">10</div>
+                            <div class="rounded-2 py-1">11</div><div class="rounded-2 py-1">12</div><div class="rounded-2 py-1">13</div><div class="rounded-2 py-1">14</div><div class="rounded-2 py-1">15</div>
+                            <div class="cal-event rounded-2 py-1 bg-white text-purple fw-bold position-relative">16</div>
+                            <div class="rounded-2 py-1">17</div>
+                            <div class="rounded-2 py-1">18</div><div class="rounded-2 py-1">19</div><div class="rounded-2 py-1">20</div><div class="rounded-2 py-1">21</div><div class="rounded-2 py-1">22</div><div class="rounded-2 py-1">23</div>
+                            <div class="cal-event rounded-2 py-1 bg-white text-purple fw-bold position-relative">24</div>
+                        </div>
+
+                        <div class="d-flex justify-content-between align-items-center mt-3 p-3 rounded-3 bg-white bg-opacity-25">
+                            <div>
+                                <div class="small opacity-75">Next up &middot; 16 Feb</div>
+                                <div class="fw-bold">UI Best Practices</div>
+                            </div>
+                            <span class="badge rounded-pill bg-white text-purple px-3 py-2">18 seats left</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!---------------------------------Upcoming Events---------------------------------------->
+
+    <main class="events-section py-5 mt-5" id="events">
+        <div class="container py-lg-4">
+            <header class="text-center mb-5">
+                <p class="section-subtitle small text-uppercase fw-bold mb-2">Schedule</p>
+                <h1>Upcoming Events</h1>
+            </header>
+
+            <div class="row g-5 mt-5">
+
+                <!-- EVENT1 -->
+                <div class="col-lg-12 col-md-6">
+                    <article class="event-card position-relative ">
+                        <div class="row align-items-center g-4">
+                            <div class="col-12 col-lg-3 text-center">
+                                <div class="event-image"><img src="assest/image/event-01 .jpg" alt="UI Best Practices">
+                                </div>
+                            </div>
+                            <div class="col-12 col-lg-9">
+
+                                <div class="row align-items-center">
+
+                                    <!-- Title -->
+                                    <div class="col-lg-5 mb-4 mb-lg-0">
+
+                                        <span class="event-tag">
+                                            Web Design
+                                        </span>
+
+                                        <h2 class="h4 fw-bold mt-3 mb-0">
+                                            UI Best Practices
+                                        </h2>
+
+                                    </div>
+
+                                    <!-- Date -->
+                                    <div
+                                        class="event-description col-4 col-lg-2 col-md-4 text-lg-start text-md-start text-sm-start ">
+
+                                        <div class="event-meta">
+                                            <span>Date:</span>
+                                            <strong>16 Feb 2036</strong>
+                                        </div>
+
+                                    </div>
+
+                                    <!-- Duration -->
+                                    <div
+                                        class="event-description col-4 col-lg-2 col-md-4 text-lg-end text-md-center text-sm-center ">
+
+                                        <div class="event-meta">
+                                            <span>Duration:</span>
+                                            <strong>22 Hours</strong>
+                                        </div>
+
+                                    </div>
+
+                                    <!-- Price -->
+                                    <div
+                                        class="event-description col-4 col-lg-2 col-md-4 text-lg-center text-md-end text-sm-end ">
+
+                                        <div class="event-meta">
+                                            <span>Price:</span>
+                                            <strong>$120</strong>
+                                        </div>
+
+                                    </div>
+
+                                    <!-- Arrow -->
+                                    <div class="col-lg-1  d-lg-flex justify-content-end">
+
+                                        <button class="arrow-button d-flex align-items-center justify-content-center"
+                                            data-bs-toggle="modal" data-bs-target="#eventModal"
+                                            data-category="Web Design" data-title="UI Best Practices"
+                                            data-description="Build clean, accessible interfaces that make every screen feel simple and intuitive."
+                                            data-seats="18">
+
+                                            <i class="bi bi-chevron-right fs-4"></i>
+
+                                        </button>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+                    </article>
+                </div>
+
+                <!-- EVENT2 -->
+                <div class="col-lg-12 col-md-6">
+                    <article class="event-card position-relative">
+                        <div class="row align-items-center g-4">
+                            <div class="col-12 col-lg-3 text-center">
+                                <div class="event-image"><img src="assest/image/event-02 .jpg" alt="New Design Trend">
+                                </div>
+                            </div>
+                            <div class="col-12 col-lg-9">
+
+                                <div class="row align-items-center">
+
+                                    <!-- Title -->
+                                    <div class="col-12 col-lg-5 mb-4 mb-lg-0">
+
+                                        <span class="event-tag">
+                                            Front End
+                                        </span>
+
+                                        <h2 class="h4 fw-bold mt-3 mb-0">
+                                            New Design Trend
+                                        </h2>
+
+                                    </div>
+
+                                    <!-- Date -->
+                                    <div
+                                        class="event-description col-4 col-lg-2 col-md-4 text-lg-start text-md-start text-sm-start">
+
+                                        <div class="event-meta">
+                                            <span>Date:</span>
+                                            <strong>24 Feb 2036</strong>
+                                        </div>
+
+                                    </div>
+
+                                    <!-- Duration -->
+                                    <div
+                                        class="event-description col-4 col-lg-2 col-md-4 text-lg-end text-md-center text-sm-center">
+
+                                        <div class="event-meta">
+                                            <span>Duration:</span>
+                                            <strong>30 Hours</strong>
+                                        </div>
+
+                                    </div>
+
+                                    <!-- Price -->
+                                    <div
+                                        class="event-description col-4 col-lg-2 col-md-4 text-lg-center text-md-end text-sm-end">
+
+                                        <div class="event-meta">
+                                            <span>Price:</span>
+                                            <strong>$320</strong>
+                                        </div>
+
+                                    </div>
+
+                                    <!-- Arrow -->
+                                    <div class="col-lg-1  d-lg-flex justify-content-end">
+
+                                        <button class="arrow-button d-flex align-items-center justify-content-center"
+                                            type="button" data-bs-toggle="modal" data-bs-target="#eventModal"
+                                            data-category="Front End" data-title="New Design Trend"
+                                            data-description="Explore the design systems, layouts, and interaction patterns shaping modern web experiences."
+                                            data-seats="12">
+
+                                            <i class="bi bi-chevron-right fs-4"></i>
+
+                                        </button>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+                    </article>
+                </div>
+
+                <!-- EVENT3 -->
+                <div class="col-lg-12 col-md-6">
+                    <article class="event-card position-relative">
+                        <div class="row align-items-center g-4">
+                            <div class="col-12 col-lg-3 text-center">
+                                <div class="event-image"><img src="assest/image/event-03 .jpg" alt="Web Programming">
+                                </div>
+                            </div>
+                            <div class="col-12 col-lg-9">
+
+                                <div class="row align-items-center">
+
+                                    <!-- Title -->
+                                    <div class="col-12 col-lg-5 mb-4 mb-lg-0">
+
+                                        <span class="event-tag">
+                                            Full Stack
+                                        </span>
+
+                                        <h2 class="h4 fw-bold mt-3 mb-0">
+                                            Web Programming
+                                        </h2>
+
+                                    </div>
+
+                                    <!-- Date -->
+                                    <div
+                                        class="event-description col-4 col-lg-2 col-md-4 text-lg-start text-md-start text-sm-start">
+
+                                        <div class="event-meta">
+                                            <span>Date:</span>
+                                            <strong>12 Mar 2036</strong>
+                                        </div>
+
+                                    </div>
+
+                                    <!-- Duration -->
+                                    <div
+                                        class="event-description col-4 col-lg-2 col-md-4 text-lg-end text-md-center text-sm-center">
+
+                                        <div class="event-meta">
+                                            <span>Duration:</span>
+                                            <strong>48 Hours</strong>
+                                        </div>
+
+                                    </div>
+
+                                    <!-- Price -->
+                                    <div
+                                        class="event-description col-4 col-lg-2 col-md-4 text-lg-center text-md-end text-sm-end">
+
+                                        <div class="event-meta">
+                                            <span>Price:</span>
+                                            <strong>$440</strong>
+                                        </div>
+
+                                    </div>
+
+                                    <!-- Arrow -->
+                                    <div class="col-lg-1  d-lg-flex justify-content-end">
+
+                                        <button class="arrow-button d-flex align-items-center justify-content-center"
+                                            type="button" data-bs-toggle="modal" data-bs-target="#eventModal"
+                                            data-category="Full Stack" data-title="Web Programming"
+                                            data-description="Create a complete web application and understand how its front end, server, and data work together."
+                                            data-seats="9">
+
+                                            <i class="bi bi-chevron-right fs-4"></i>
+
+                                        </button>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <!-- PAST EVENTS HIGHLIGHTS CAROUSEL -->
+            <section class="past-events mt-5 pt-3" id="eventsCarousel">
+                <header class="text-center mb-4">
+                    <p class="section-subtitle small text-uppercase fw-bold mb-2">Highlights</p>
+                    <h2 class="h3 fw-bold">Moments From Past Events</h2>
+                </header>
+
+                <div id="pastEventsCarousel" class="carousel slide past-events-carousel" data-bs-ride="carousel">
+                    <div class="carousel-inner rounded-4 overflow-hidden shadow">
+                        <div class="carousel-item active">
+                            <img src="assest/image/event-04.jpg" alt="UI Best Practices highlights">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="assest/image/event-05.png" alt="New Design Trend highlights">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="assest/image/event-06.jpg" alt="Web Programming highlights">
+                        </div>
+                    </div>
+
+                    <button class="carousel-control-prev" type="button" data-bs-target="#pastEventsCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#pastEventsCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#pastEventsCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#pastEventsCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#pastEventsCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Event Modal -->
+    <div class="modal fade" id="eventModal" tabindex="-1" aria-labelledby="eventModalTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow">
+                <div class="modal-header border-0 pb-0">
+                    <div>
+                        <span class="event-tag" id="modalCategory"></span>
+                        <h2 class="modal-title fs-4 fw-bold mt-3" id="eventModalTitle"></h2>
+                    </div>
+
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close">
+                    </button>
+
+                </div>
+
+                <div class="modal-body pt-3">
+
+                    <p class="text-secondary mb-3" id="modalDescription"></p>
+                    <div class="seats-box p-3 d-flex align-items-center gap-3">
+                        <i class="bi bi-people-fill fs-3"></i>
+
+                        <div>
+                            <strong id="modalSeats"></strong>
+                            <br>
+                            <span class="small">
+                                seats still available
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="modal-footer border-0 pt-0">
+
+                    <button class="btn btn-light px-4" data-bs-dismiss="modal">
+                        Cancel
+                    </button>
+
+                    <a href="Register.html" class="btn btn-purple px-4 text-white">
+                        Register Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!---------------------------------Footer---------------------------------------->
+<footer class="footer-section">
+  <div class="footer-shape shape-one"></div>
+  <div class="footer-shape shape-two"></div>
+
+  <div class="container">
+    <div class="row g-5 footer-top">
+      <div class="col-lg-3 col-md-6">
+        <a class="site-logo footer-logo" href="#">SCHOLAR</a>
+        <p class="footer-about">
+          Scholar helps students and teachers connect through simple,
+          modern online courses. Our mission is to make quality
+          education accessible to everyone, everywhere.
+        </p>
+        <div class="footer-social">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-6">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html#home">Home</a></li>
+          <li><a href="index.html#service">Services</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="index.html#team">Team</a></li>
+          <li><a href="events.html">Events</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-md-6">
+        <h4>Courses</h4>
+        <ul class="footer-links">
+          <li><a href="courses.html">Web Design</a></li>
+          <li><a href="courses.html">Development</a></li>
+          <li><a href="courses.html">WordPress</a></li>
+          <li><a href="courses.html">Full Stack</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-md-6">
+  <h4>Explore More</h4>
+  <ul class="footer-links">
+    <li><a href="index.html#service">Services</a></li>
+    <li><a href="index.html#team">Team</a></li>
+    <li><a href="events.html">Events</a></li>
+  </ul>
+</div>
+      <div class="col-lg-3 col-md-6">
+        <h4>Contact Us</h4>
+        <ul class="footer-contact">
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            123 Main Street, New York, USA
+          </li>
+          <li>
+            <i class="fa-solid fa-envelope"></i>
+            info@scholar.com
+          </li>
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            +1 234 567 890
+          </li>
+        </ul>
+
+        <div class="footer-map">
+          <iframe
+            src="https://www.google.com/maps?q=New%20York&output=embed"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+    <hr class="footer-divider">
+    <div class="footer-bottom">
+      <p>Copyright © 2026 Scholar Organization. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<button id="backToTop" class="btn  rounded-circle position-fixed bottom-0 end-0 m-4">
+    <i class="bi bi-chevron-double-up"></i>
+  </button>
+
+    <script src="assest/js/bootstrap.min.js"></script>
+    <script src="assest/js/plugin.js"></script>
+
+</body>
+
+</html>
